@@ -1,0 +1,77 @@
+
+.insta{
+    border: box;
+    margin-left: 400px;
+    background-color: white;
+    margin-right: 400px;
+    background-color: black;
+    color: aliceblue;
+}
+.main{
+    
+}
+.box1{
+    display: flex;
+    gap: 20px;
+}
+.menu ul {
+display: flex;
+gap: 50px;
+}
+.menu ul a{
+text-decoration: none;
+color: aliceblue;
+}
+.box2{
+    display: flex;
+    gap: 50px;
+}
+img{
+    border-radius: 200px;
+    height: 150px;
+    width: 150px;
+    
+}
+.container3{
+    display: flex;
+    gap: 50px;
+    
+    
+}
+
+.box3{
+    display: flex;
+    gap: 30px;
+    border-radius: 50px;
+}
+button{
+    background-color: gray;
+    border-radius: 5px;
+    height: 30px;
+    width: 150px;
+}
+.highlights{
+    padding-top: 50px;
+    display: flex;
+    gap: 20px;
+}
+.highlights img{
+    border-radius: 100px;
+    height: 90px;
+    width: 90px;
+}
+.reel{
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    padding-top: 50px;
+}
+.posts{
+    padding-top: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+.posts img{
+    border-radius: 5px;
+}
